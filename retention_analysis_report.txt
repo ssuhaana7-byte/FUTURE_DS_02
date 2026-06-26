@@ -1,0 +1,4 @@
+Customer Retention Report
+Overall churn rate: 26.5%
+Highest-risk contract: Month-to-month
+Key drivers: short tenure, month-to-month plans, electronic check, fiber optic internet, lack of support add-ons
